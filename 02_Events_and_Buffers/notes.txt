@@ -1,0 +1,24 @@
+What are events in Nodejs?
+- Nodejs follow event driven architecture, where action (Events) trigger specific responses.
+- The Event Emitter Class in the events module is used to handle events in the nodejs.
+- Events in the Nodejs work like a publisher-subscriber (pub-sub) model, where an event is emitted and event listners(handlers) respond to it.
+
+Why use Events ?
+- It does'nt choke your cpu or any other resources for unnecssary reasons, it only happens when it needs to happen.
+- Helps in asychronous programming without the callback hell.
+- Used heavly in real-time applications like chat apps, notifications and streams.
+- Event driver architecture is core foundation for majority of the core modules like fs, http and streams (use event internally).
+
+What are Buffers in Nodejs?
+- A buffer is a temporary storage area for bineary data.
+- Nodejs does not support direct manipulation (like C/C++) so buffers help handle raw data effectively.
+- Used mostly with dealing with file streams, network data, and binary protocols.
+
+
+Why do we need Buffers?
+- JavaScript Strings are UTF-16 encoding, making direct binary data inefficient.
+- Buffers store binary data outside V8's heap.
+- Useful when working with:
+    - File System (fs module).
+    - Networking(TCP, UDP, websockets).
+    - Streams (Handling chunks of data).
